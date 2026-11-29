@@ -1,236 +1,272 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>國中SEXの経験定理 | 非公認研究機関</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>学習性交換研究機構｜勉強経験人数の新常識</title>
 <style>
-* { box-sizing:border-box; }
-body {
-  margin:0;
-  background:#101827;
-  color:#f4f4f4;
-  font-family:"Yu Gothic",sans-serif;
-  line-height:1.8;
+:root {
+ --navy:#101b32; --gold:#d9ad72; --cream:#f7f4ed;
+ --ink:#19243a; --muted:#778096;
 }
-header {
-  min-height:90vh;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
-  align-items:center;
-  text-align:center;
-  padding:30px 20px;
-  background:radial-gradient(circle at center,#263b56,#101827 70%);
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ margin:0;background:var(--cream);color:var(--ink);
+ font-family:"Noto Sans JP",sans-serif;
+ line-height:1.85;
 }
-.tag {
-  border:1px solid #d8b66b;
-  color:#d8b66b;
-  padding:4px 14px;
-  border-radius:30px;
-  font-size:12px;
+header{
+ background:var(--navy);color:white;padding:18px 7%;
+ display:flex;justify-content:space-between;align-items:center;
+ position:sticky;top:0;z-index:10;
 }
-h1 {
-  font-size:clamp(32px,7vw,65px);
-  color:#e9ca83;
-  line-height:1.3;
-  margin:25px 0 5px;
+.logo{font-weight:900;letter-spacing:2px}
+nav a{color:white;text-decoration:none;margin-left:20px;font-size:12px}
+.hero{
+ background:linear-gradient(135deg,#101b32,#253d5b);
+ color:white;text-align:center;padding:100px 20px 90px;
 }
-.subtitle { letter-spacing:4px;color:#aaa; }
-header p { color:#ddd; }
-nav {
-  position:sticky;top:0;
-  background:#172438;
-  padding:12px;
-  text-align:center;
-  z-index:10;
+.tag{color:var(--gold);letter-spacing:4px;font-size:12px}
+h1{font-size:clamp(34px,7vw,68px);line-height:1.35;margin:25px 0}
+.hero p{color:#c9d2df}
+.gold{color:var(--gold)}
+.btn{
+ display:inline-block;padding:14px 32px;
+ background:var(--gold);color:#101b32;
+ border:0;text-decoration:none;font-weight:bold;
+ cursor:pointer;border-radius:3px;margin-top:20px;
 }
-nav a {
-  color:#e9ca83;
-  margin:0 12px;
-  text-decoration:none;
-  font-size:13px;
+section{padding:75px 7%;max-width:1100px;margin:auto}
+.center{text-align:center}
+.kicker{color:#b08047;font-size:12px;letter-spacing:3px}
+h2{font-size:32px;line-height:1.5}
+.lead{color:var(--muted)}
+.formula{
+ background:var(--navy);color:white;padding:40px 20px;
+ text-align:center;margin:30px 0;border-radius:8px;
 }
-main { max-width:850px;margin:auto;padding:30px 20px; }
-section { margin:65px 0; }
-h2 {
-  color:#e9ca83;
-  border-bottom:1px solid #52627a;
-  padding-bottom:10px;
+.formula strong{font-size:clamp(19px,4vw,30px);color:var(--gold)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{
+ background:white;padding:26px;border:1px solid #e8e1d6;
+ border-radius:7px;
 }
-.card {
-  background:#1d2c40;
-  border:1px solid #34465e;
-  border-radius:15px;
-  padding:25px;
-  margin:20px 0;
+.number{font-size:35px;color:#bd925c;font-weight:900}
+.steps{border-left:2px solid var(--gold);padding-left:25px}
+.step{margin:25px 0}
+.step b{font-size:18px}
+.calculator{
+ background:#fff;padding:35px;border-radius:8px;
+ max-width:600px;margin:30px auto;
 }
-.formula {
-  text-align:center;
-  font-size:clamp(30px,6vw,48px);
-  font-weight:bold;
-  color:#e9ca83;
-  padding:20px;
+input,select,textarea{
+ width:100%;padding:13px;margin:8px 0 18px;
+ border:1px solid #d8d8d8;background:#fff;
+ font:inherit;border-radius:3px;
 }
-.note { color:#9eacc0;font-size:12px; }
-.steps {
-  border-left:3px solid #d8b66b;
-  padding-left:20px;
-  margin:25px 0;
+label{font-size:13px;font-weight:bold}
+.result{
+ background:var(--navy);color:white;padding:25px;
+ text-align:center;margin-top:20px;
 }
-.steps h3 { color:#e9ca83; }
-input {
-  width:100%;
-  padding:14px;
-  border-radius:8px;
-  border:1px solid #52627a;
-  background:#101827;
-  color:white;
-  font-size:18px;
-  margin:10px 0;
+.result strong{display:block;color:var(--gold);font-size:42px}
+.support{background:#ece7dc;max-width:none}
+.support-inner{max-width:750px;margin:auto}
+button{font:inherit}
+.faq{border-bottom:1px solid #ddd;padding:18px 0}
+footer{
+ background:var(--navy);color:#aebbd0;
+ text-align:center;padding:40px 15px;font-size:12px;
 }
-button {
-  width:100%;
-  padding:15px;
-  border:0;
-  border-radius:8px;
-  background:#d8b66b;
-  color:#101827;
-  font-size:17px;
-  font-weight:bold;
-  cursor:pointer;
-}
-button:hover { background:#f0d89e; }
-#result {
-  display:none;
-  text-align:center;
-  font-size:25px;
-  color:#e9ca83;
-  padding:20px;
-}
-footer {
-  text-align:center;
-  padding:40px 15px;
-  background:#0a111c;
-  color:#8491a4;
-  font-size:12px;
+@media(max-width:650px){
+ nav{display:none}
+ .cards{grid-template-columns:1fr}
+ section{padding:55px 6%}
 }
 </style>
 </head>
 <body>
 
 <header>
-  <span class="tag">非公認・非科学的研究機関</span>
-  <h1>國中SEXの<br>経験定理</h1>
-  <div class="subtitle">THE EXPERIENCE THEOREM</div>
-  <p>「学べば学ぶほど、経験人数は増えていく。」</p>
-  <p class="note">Presented by 國中非公認研究所</p>
+ <div class="logo">LSRI. <small>2026</small></div>
+ <nav>
+  <a href="#theory">研究理念</a>
+  <a href="#formula">公式</a>
+  <a href="#calculator">計算機</a>
+  <a href="#support">応援応募</a>
+ </nav>
 </header>
 
-<nav>
-  <a href="#theory">定理</a>
-  <a href="#process">研究内容</a>
-  <a href="#calculator">計算機</a>
-</nav>
-
-<main>
+<div class="hero">
+ <div class="tag">LEARNING & SEXUAL RESEARCH INSTITUTE</div>
+ <h1>勉強は、もう一つの<br><span class="gold">性交渉である。</span></h1>
+ <p>その一問が、あなたの経験人数を増やしている。</p>
+ <p>我々は、学習行為における新たな価値観を提唱します。</p>
+ <a href="#theory" class="btn">研究内容を知る →</a>
+</div>
 
 <section id="theory">
-<h2>01｜経験定理の定義</h2>
-<div class="card">
-<p>
-人間が勉強をするという行為は、単なる知識の獲得ではない。
-我々の研究によれば、問題を1問解くごとに経験値が1増加することが判明した。
-</p>
-<div class="formula">E = Q + S</div>
-<p>E：理論上の経験人数</p>
-<p>Q：解いた問題の総数</p>
-<p>S：実際の経験人数</p>
-<p class="note">※同じ問題の重複カウントは禁止とする。</p>
-</div>
+ <div class="center">
+  <div class="kicker">OUR PHILOSOPHY</div>
+  <h2>勉強と性交渉。<br>そこに本質的な違いはあるのか。</h2>
+  <p class="lead">一見、全く異なる二つの行為。しかし、工程を分解すると驚くべき共通点が浮かび上がります。</p>
+ </div>
+ <div class="cards">
+  <div class="card">
+   <div class="number">01</div>
+   <h3>準備段階</h3>
+   <p>カバンから筆箱と教材を取り出す。<br>これは前戯に相当する。</p>
+  </div>
+  <div class="card">
+   <div class="number">02</div>
+   <h3>実行段階</h3>
+   <p>一問を解く。<br>ここからフィニッシュまでが本番である。</p>
+  </div>
+  <div class="card">
+   <div class="number">03</div>
+   <h3>事後段階</h3>
+   <p>答え合わせを行う。<br>これはピロートークに相当する。</p>
+  </div>
+ </div>
 </section>
 
-<section id="process">
-<h2>02｜勉強における3つの段階</h2>
-
-<div class="steps">
-<h3>第一段階：準備</h3>
-<p>カバンから筆箱と教材を取り出す。</p>
-<p>研究上、導入過程として分類される。</p>
-</div>
-
-<div class="steps">
-<h3>第二段階：問題攻略</h3>
-<p>問題を1問解くごとに経験値が1増加する。</p>
-<p>10問解いた場合、理論上10人分の経験値を獲得する。</p>
-</div>
-
-<div class="steps">
-<h3>第三段階：答え合わせ</h3>
-<p>自分の解答を確認し、間違いを振り返る。</p>
-<p>研究者の間では反省会とも呼ばれる。</p>
-</div>
-</section>
-
-<section id="calculator">
-<h2>03｜経験人数シミュレーター</h2>
-<div class="card">
-<p>あなたの勉強量から理論値を算出します。</p>
-
-<label>解いた問題数</label>
-<input type="number" id="questions" min="0" value="10">
-
-<label>実際の経験人数（任意・自己申告）</label>
-<input type="number" id="actual" min="0" value="0">
-
-<button onclick="calculate()">研究結果を算出する</button>
-
-<div id="result"></div>
-</div>
+<section id="formula">
+ <div class="center">
+  <div class="kicker">THE FUNDAMENTAL EQUATION</div>
+  <h2>学習性交換理論・基本公式</h2>
+ </div>
+ <div class="formula">
+  <p>あなたの経験人数は？</p>
+  <strong>問題数 ＋ 実際の経験人数</strong>
+  <p>= 総合経験人数</p>
+  <small>※同一問題の重複実施は認められません。</small>
+ </div>
+ <p>例えば、100問の問題を解き、実際の経験人数が3人だった場合、あなたの総合経験人数は103人となります。</p>
+ <p>恐れることはありません。あなたは知らない間に、想像以上の経験を積んでいるのです。</p>
 </section>
 
 <section>
-<h2>04｜研究機関からの声明</h2>
-<div class="card">
-<p>
-「10問解いたら10人分の経験値が増える。」
-</p>
-<p>
-受験生の皆様におかれましては、過度な経験値の蓄積に十分ご注意ください。
-</p>
-<p style="color:#e9ca83;text-align:right">
-國中非公認研究所 所長
-</p>
-</div>
+ <div class="center">
+  <div class="kicker">RESEARCH PROCESS</div>
+  <h2>勉強の三段階理論</h2>
+ </div>
+ <div class="steps">
+  <div class="step"><b>第一段階：準備</b><br>教材を開き、学習環境を整える。期待と緊張が交差する時間。</div>
+  <div class="step"><b>第二段階：実践</b><br>問題に取り組む。新しい経験が刻まれる瞬間。</div>
+  <div class="step"><b>第三段階：検証</b><br>答え合わせをする。経験を振り返り、次の成長につなげる。</div>
+ </div>
 </section>
 
-</main>
+<section id="calculator">
+ <div class="center">
+  <div class="kicker">EXPERIENCE COUNTER</div>
+  <h2>経験人数シミュレーター</h2>
+  <p class="lead">あなたの人生に刻まれた経験を数値化します。</p>
+ </div>
+ <div class="calculator">
+  <label>今までに解いたことのある問題数</label>
+  <input type="number" id="questions" min="0" value="0">
+  <label>実際の性交渉経験人数</label>
+  <input type="number" id="partners" min="0" value="0">
+  <button class="btn" onclick="calculate()">経験人数を算出する</button>
+  <div class="result" id="result" aria-live="polite">
+   <p>あなたの総合経験人数</p>
+   <strong>？？？人</strong>
+   <small>まだあなたの真の実力は分かりません。</small>
+  </div>
+ </div>
+</section>
+
+<section class="support" id="support">
+ <div class="support-inner">
+  <div class="center">
+   <div class="kicker">SUPPORT APPLICATION</div>
+   <h2>本研究への応援応募</h2>
+   <p>我々の提唱する新理論を、あなたも応援しませんか。</p>
+  </div>
+  <form id="supportForm">
+   <label>お名前・ハンドルネーム</label>
+   <input required placeholder="例：現役受験生">
+
+   <label>メールアドレス（任意）</label>
+   <input type="email" placeholder="example@example.com">
+
+   <label>あなたの研究への立場</label>
+   <select required>
+    <option value="">選択してください</option>
+    <option>全面的に支持する</option>
+    <option>概ね賛成である</option>
+    <option>興味深い研究だと思う</option>
+    <option>もっと研究を進めてほしい</option>
+    <option>正直よく分からないが応援する</option>
+   </select>
+
+   <label>あなたの応援メッセージ</label>
+   <textarea rows="5" placeholder="研究機構への熱い思いをご記入ください。"></textarea>
+
+   <label><input type="checkbox" required style="width:auto;margin-right:8px">
+   本サイトが学術的ジョークであることを理解しました。</label>
+
+   <button type="submit" class="btn" style="width:100%">研究機構に応援を届ける</button>
+  </form>
+  <p id="thanks" class="center" aria-live="polite"></p>
+  <p class="lead" style="font-size:11px;text-align:center">
+   ※このデモフォームは入力内容を送信・保存しません。
+  </p>
+ </div>
+</section>
+
+<section>
+ <div class="center">
+  <div class="kicker">FREQUENTLY ASKED QUESTIONS</div>
+  <h2>よくある質問</h2>
+ </div>
+ <div class="faq">
+  <b>Q. 同じ問題を何回も解いた場合は？</b>
+  <p>A. 原則として初回のみカウントします。経験の水増しは禁止です。</p>
+ </div>
+ <div class="faq">
+  <b>Q. 間違えた問題も経験人数に含まれますか？</b>
+  <p>A. 当然です。成功・失敗にかかわらず、経験した事実は変わりません。</p>
+ </div>
+ <div class="faq">
+  <b>Q. 勉強しすぎると枯れませんか？</b>
+  <p>A. 個人差があります。適切な休息と水分補給を推奨しています。</p>
+ </div>
+ <div class="faq">
+  <b>Q. この理論は本当に科学的ですか？</b>
+  <p>A. 本サイトはジョークを目的とした架空の研究機関です。実証された科学理論ではありません。</p>
+ </div>
+</section>
 
 <footer>
-<p>國中SEXの経験定理 © 2026</p>
-<p>本サイトは完全なジョーク・風刺を目的とした架空の研究機関です。</p>
-<p>科学的根拠・医学的根拠は一切ありません。</p>
+ <div class="logo">LSRI.</div>
+ <p>LEARNING & SEXUAL RESEARCH INSTITUTE</p>
+ <p>勉強するすべての人に、無限の経験を。</p>
+ <p>© 2026 学習性交換研究機構（架空団体）</p>
 </footer>
 
 <script>
-function calculate() {
-  const q = Number(document.getElementById("questions").value);
-  const s = Number(document.getElementById("actual").value);
-  const result = document.getElementById("result");
-
-  if (!Number.isInteger(q) || !Number.isInteger(s) ||
-      q < 0 || s < 0) {
-    alert("0以上の整数を入力してください！");
-    return;
-  }
-
-  result.style.display = "block";
-  result.innerHTML =
-    "研究結果が出ました！<br>" +
-    "<strong>" + (q+s) + "人</strong>" +
-    "<div style='font-size:14px;color:#aaa'>理論上の経験人数</div>";
+function calculate(){
+ const q=Math.max(0,Math.floor(Number(document.getElementById('questions').value)||0));
+ const p=Math.max(0,Math.floor(Number(document.getElementById('partners').value)||0));
+ const total=q+p;
+ document.getElementById('result').innerHTML=
+ `<p>あなたの総合経験人数</p>
+ <strong>${total.toLocaleString()}人</strong>
+ <small>${total>=1000?'もはや伝説級の経験者です。':
+ total>=100?'相当な経験を積んでいます。':
+ total>=10?'着実に経験を重ねています。':
+ 'これからの成長に期待しています。'}</small>`;
 }
+document.getElementById('supportForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ document.getElementById('thanks').innerHTML=
+ '🎉 ご応募ありがとうございます！<br>あなたの一票が、学問の未来を切り拓きます。';
+ this.reset();
+});
 </script>
-
 </body>
 </html>
