@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>國中SEXの経験定理 | 非公認研究機関</title>
+<style>
+* { box-sizing:border-box; }
+body {
+  margin:0;
+  background:#101827;
+  color:#f4f4f4;
+  font-family:"Yu Gothic",sans-serif;
+  line-height:1.8;
+}
+header {
+  min-height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:30px 20px;
+  background:radial-gradient(circle at center,#263b56,#101827 70%);
+}
+.tag {
+  border:1px solid #d8b66b;
+  color:#d8b66b;
+  padding:4px 14px;
+  border-radius:30px;
+  font-size:12px;
+}
+h1 {
+  font-size:clamp(32px,7vw,65px);
+  color:#e9ca83;
+  line-height:1.3;
+  margin:25px 0 5px;
+}
+.subtitle { letter-spacing:4px;color:#aaa; }
+header p { color:#ddd; }
+nav {
+  position:sticky;top:0;
+  background:#172438;
+  padding:12px;
+  text-align:center;
+  z-index:10;
+}
+nav a {
+  color:#e9ca83;
+  margin:0 12px;
+  text-decoration:none;
+  font-size:13px;
+}
+main { max-width:850px;margin:auto;padding:30px 20px; }
+section { margin:65px 0; }
+h2 {
+  color:#e9ca83;
+  border-bottom:1px solid #52627a;
+  padding-bottom:10px;
+}
+.card {
+  background:#1d2c40;
+  border:1px solid #34465e;
+  border-radius:15px;
+  padding:25px;
+  margin:20px 0;
+}
+.formula {
+  text-align:center;
+  font-size:clamp(30px,6vw,48px);
+  font-weight:bold;
+  color:#e9ca83;
+  padding:20px;
+}
+.note { color:#9eacc0;font-size:12px; }
+.steps {
+  border-left:3px solid #d8b66b;
+  padding-left:20px;
+  margin:25px 0;
+}
+.steps h3 { color:#e9ca83; }
+input {
+  width:100%;
+  padding:14px;
+  border-radius:8px;
+  border:1px solid #52627a;
+  background:#101827;
+  color:white;
+  font-size:18px;
+  margin:10px 0;
+}
+button {
+  width:100%;
+  padding:15px;
+  border:0;
+  border-radius:8px;
+  background:#d8b66b;
+  color:#101827;
+  font-size:17px;
+  font-weight:bold;
+  cursor:pointer;
+}
+button:hover { background:#f0d89e; }
+#result {
+  display:none;
+  text-align:center;
+  font-size:25px;
+  color:#e9ca83;
+  padding:20px;
+}
+footer {
+  text-align:center;
+  padding:40px 15px;
+  background:#0a111c;
+  color:#8491a4;
+  font-size:12px;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <span class="tag">非公認・非科学的研究機関</span>
+  <h1>國中SEXの<br>経験定理</h1>
+  <div class="subtitle">THE EXPERIENCE THEOREM</div>
+  <p>「学べば学ぶほど、経験人数は増えていく。」</p>
+  <p class="note">Presented by 國中非公認研究所</p>
+</header>
+
+<nav>
+  <a href="#theory">定理</a>
+  <a href="#process">研究内容</a>
+  <a href="#calculator">計算機</a>
+</nav>
+
+<main>
+
+<section id="theory">
+<h2>01｜経験定理の定義</h2>
+<div class="card">
+<p>
+人間が勉強をするという行為は、単なる知識の獲得ではない。
+我々の研究によれば、問題を1問解くごとに経験値が1増加することが判明した。
+</p>
+<div class="formula">E = Q + S</div>
+<p>E：理論上の経験人数</p>
+<p>Q：解いた問題の総数</p>
+<p>S：実際の経験人数</p>
+<p class="note">※同じ問題の重複カウントは禁止とする。</p>
+</div>
+</section>
+
+<section id="process">
+<h2>02｜勉強における3つの段階</h2>
+
+<div class="steps">
+<h3>第一段階：準備</h3>
+<p>カバンから筆箱と教材を取り出す。</p>
+<p>研究上、導入過程として分類される。</p>
+</div>
+
+<div class="steps">
+<h3>第二段階：問題攻略</h3>
+<p>問題を1問解くごとに経験値が1増加する。</p>
+<p>10問解いた場合、理論上10人分の経験値を獲得する。</p>
+</div>
+
+<div class="steps">
+<h3>第三段階：答え合わせ</h3>
+<p>自分の解答を確認し、間違いを振り返る。</p>
+<p>研究者の間では反省会とも呼ばれる。</p>
+</div>
+</section>
+
+<section id="calculator">
+<h2>03｜経験人数シミュレーター</h2>
+<div class="card">
+<p>あなたの勉強量から理論値を算出します。</p>
+
+<label>解いた問題数</label>
+<input type="number" id="questions" min="0" value="10">
+
+<label>実際の経験人数（任意・自己申告）</label>
+<input type="number" id="actual" min="0" value="0">
+
+<button onclick="calculate()">研究結果を算出する</button>
+
+<div id="result"></div>
+</div>
+</section>
+
+<section>
+<h2>04｜研究機関からの声明</h2>
+<div class="card">
+<p>
+「10問解いたら10人分の経験値が増える。」
+</p>
+<p>
+受験生の皆様におかれましては、過度な経験値の蓄積に十分ご注意ください。
+</p>
+<p style="color:#e9ca83;text-align:right">
+國中非公認研究所 所長
+</p>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p>國中SEXの経験定理 © 2026</p>
+<p>本サイトは完全なジョーク・風刺を目的とした架空の研究機関です。</p>
+<p>科学的根拠・医学的根拠は一切ありません。</p>
+</footer>
+
+<script>
+function calculate() {
+  const q = Number(document.getElementById("questions").value);
+  const s = Number(document.getElementById("actual").value);
+  const result = document.getElementById("result");
+
+  if (!Number.isInteger(q) || !Number.isInteger(s) ||
+      q < 0 || s < 0) {
+    alert("0以上の整数を入力してください！");
+    return;
+  }
+
+  result.style.display = "block";
+  result.innerHTML =
+    "研究結果が出ました！<br>" +
+    "<strong>" + (q+s) + "人</strong>" +
+    "<div style='font-size:14px;color:#aaa'>理論上の経験人数</div>";
+}
+</script>
+
+</body>
+</html>
